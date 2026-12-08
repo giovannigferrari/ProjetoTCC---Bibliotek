@@ -27,7 +27,7 @@ O Bibliotek é um sistema web desenvolvido para auxiliar no gerenciamento de bib
 | MySQL | Banco de dados relacional. |
 | HTML, CSS e JavaScript | Estrutura, apresentação e interações da interface. |
 
-Versões identificadas no ambiente anteriormente utilizado: Laravel 13.23.0 e PHP 8.3 ou superior. As versões de MySQL, Bootstrap e eventuais dependências Node.js devem ser confirmadas nos arquivos de configuração do projeto.
+Versões identificadas no ambiente anteriormente utilizado: Laravel 12.54.1 e PHP 8.3.6. As versões de MySQL, Bootstrap e eventuais dependências Node.js devem ser confirmadas nos arquivos de configuração do projeto.
 
 ## 1.3 Arquitetura {#arquitetura}
 
