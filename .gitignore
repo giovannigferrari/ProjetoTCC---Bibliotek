@@ -25,3 +25,10 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+.env
+/vendor/
+/node_modules/
+/Codigo/
+/Codigo.zip
+/gitmore
+/public/teste-banco.php
