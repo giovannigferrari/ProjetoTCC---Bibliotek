@@ -32,3 +32,28 @@ Thumbs.db
 /Codigo.zip
 /gitmore
 /public/teste-banco.php
+# Dependências em qualquer subpasta
+**/vendor/
+**/node_modules/
+
+# Arquivos de ambiente e credenciais
+.env.*
+**/.env
+**/.env.*
+**/auth.json
+
+# Cache e arquivos temporários do Laravel
+**/bootstrap/cache/*.php
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/testing/*
+**/storage/framework/views/*.php
+**/storage/logs/*.log
+
+# Arquivos privados enviados por usuários
+/Codigo Fonte/storage/app/public/avatars/
+/Codigo Fonte/storage/app/public/tccs/
+
+# Scripts de teste de banco
+**/teste-banco.php
+!**/.env.example
